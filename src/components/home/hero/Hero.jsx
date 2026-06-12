@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import Heading from "../../common/heading/Heading";
 import "./Hero.css";
 
@@ -11,9 +12,9 @@ const Hero = () => {
             <Heading subtitle='WELCOME TO RESUME ANALYZER' title='Enhance Your Career with Expert Resume Analysis' />
             <p>Unlock your potential with personalized resume feedback that helps you stand out in a competitive job market.</p>
             <div className='button'>
-              <button className='primary-btn'>
+              <Link to='/analyzer' className='primary-btn'>
                 ANALYZE MY RESUME <i className='fa fa-long-arrow-alt-right'></i>
-              </button>
+              </Link>
               <button>
                 LEARN MORE <i className='fa fa-long-arrow-alt-right'></i>
               </button>

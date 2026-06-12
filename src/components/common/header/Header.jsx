@@ -22,12 +22,12 @@ const Header = () => {
               <Link to='/analyzer'>Analyzer</Link>
             </li>
             <li>
-              <Link to='/Chatbot'>Chatbot</Link>
+              <Link to='/contact'>Contact</Link>
             </li>
 
           </ul>
           <div className='start'>
-            <div className='button'>GET Analysis</div>
+            <Link to='/analyzer' className='button'>GET Analysis</Link>
           </div>
           <button className='toggle' onClick={() => setClick(!click)}>
             {click ? <i className='fa fa-times'> </i> : <i className='fa fa-bars'></i>}
